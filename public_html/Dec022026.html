@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    
+    <script>
+        for(let row = 1; row <= 3; row++) {
+            for(let col = 1; col <= row; col++) {
+                document.write('*');
+            }
+            document.write('<br>');
+        }
+
+        document.write('<h2>Rev</h2>')
+
+        for(let row = 3; row >= 1; row--) {
+            for(let col = 1; col <= row; col++) {
+                document.write('*');
+            }
+            document.write('<br>');
+        }
+
+        document.write('<h2>Even Numbers</h2>');
+
+        for(let num = 1; num <= 10; num++) {
+            if(num % 2 == 0) {
+                document.write(`${num}<br>`);
+            }
+        }
+
+        document.write('<h2>OR</h2>');
+        
+        for(let num = 1; num <= 10; num++) {
+            if(num % 2 != 0) {
+                continue;
+            }
+            document.write(`${num}<br>`);
+        }
+
+        document.write('<h2>Odd Numbers</h2>')
+
+        for(let num = 1; num <= 10; num++) {
+            if(num % 2 == 0) {
+                continue;
+            }
+            document.write(`${num}<br>`);
+        }
+
+        document.write('<h2>OR</h2>');
+        
+        for(let num = 1; num <= 10; num++) {
+            if(num % 2 != 0) {                
+                document.write(`${num}<br>`);
+            }
+        }
+
+        document.write('Prime and Composite Numbers');
+
+        let num = Number(prompt("Enter any number"));
+        let isPrime = true;
+
+        for(let dvr = 2; dvr < num; dvr++) {
+            if(num % dvr == 0) {
+                isPrime = false;
+                break;
+            }
+        }
+
+        if(isPrime) {
+            document.write(`<p>${num} is Prime</p>`);
+        }else {
+            document.write(`<p>${num} is Composite</p>`);
+        }
+
+    </script>
+</body>
+</html>
