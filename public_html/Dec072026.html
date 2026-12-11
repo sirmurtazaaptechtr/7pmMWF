@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Form Input</title>
+</head>
+<body>
+    <h1>Welcome to Table Mania</h1>    
+    <form>
+        <div>
+            <label for="tabInput"><strong>Table number: </strong></label>
+            <input type="number" name="tab_input" id="tabInput" placeholder="enter table number">
+        </div>
+        <br>
+        <div>
+            <label for="tabSt"><strong>Table Start: </strong></label>
+            <input type="number" name="tab_st" id="tabSt">
+        </div>
+        <br>
+        <div>
+            <label for="tabEd"><strong>Table End: </strong></label>
+            <input type="number" name="tab_ed" id="tabEd">
+        </div>
+        <br>
+        <div>
+            <input type="button" value="Generate" name="go_btn" id="goBtn">
+        </div>        
+    </form>
+
+    <div id="outBox"></div>
+
+    <script src="js/Dec072026.js"></script>
+</body>
+</html>
